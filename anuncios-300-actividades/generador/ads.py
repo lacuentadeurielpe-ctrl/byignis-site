@@ -274,6 +274,79 @@ def a10_tarde():
 </div>
 <div class="cta">300 actividades listas para elegir <b>Ver más →</b></div>''')
 
+@ad
+def a11_habilidades():
+    hab = [('lapiz', 'Agarrar bien el lápiz', 'mostaza'), ('tijeras', 'Usar tijeras', 'rojo'), ('boton', 'Abotonarse', 'verde'), ('camiseta', 'Vestirse solo', 'naranja'),
+           ('cuchara', 'Comer solo', 'azul'), ('cepillo', 'Lavarse los dientes', 'turquesa'), ('cordones', 'Atarse los cordones', 'morado'), ('pompon', 'Fuerza en las manos', 'rosa')]
+    g = ''.join(f'''<div style="background:#fff;border-radius:26px;padding:34px 16px 30px;text-align:center;border-bottom:8px solid {C[c]}">
+<div style="width:120px;height:120px;margin:0 auto 12px">{icono(k)}</div><div style="font-weight:900;font-size:28px;line-height:1.12">{t}</div></div>''' for k, t, c in hab)
+    return pagina(f'''{arco()}
+<div style="padding:56px 60px 0"><div class="logo">byignis</div>
+<h1 class="bc" style="font-size:88px;margin-top:16px">Juegos hoy,<br><span class="morado">habilidades para toda la vida</span></h1>
+<p style="font-size:33px;font-weight:700;color:{C['gris']};margin-top:16px">Lo que tu hijo practica con las actividades:</p></div>
+<div style="position:absolute;left:60px;right:60px;top:430px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px">{g}</div>
+<div style="position:absolute;left:60px;right:60px;top:1110px;font-size:29px;font-weight:800;color:{C['gris']}">300 actividades que trabajan motricidad, autonomía y atención, paso a paso.</div>
+<div class="cta">300 actividades + 4 regalos <b>Ver más →</b></div>''')
+
+@ad
+def a12_camino():
+    pasos = [(plato_con_ganchos(140), 'Pone ganchos de ropa', 'Juego'), (ilus_pompones(140), 'Usa la pinza', 'Práctica'),
+             (icono('lapiz'), 'Agarra bien el lápiz', 'Habilidad'), (None, 'Escribe su nombre', 'Logro')]
+    nombre = f'<div style="font-family:CV;font-weight:700;font-size:64px;color:{C["azul"]};line-height:1;transform:rotate(-4deg)">Mateo</div>'
+    cols = [C['rosa'], C['azul'], C['mostaza'], C['verde']]
+    filas = ''
+    for i, (svg, t, et) in enumerate(pasos):
+        dentro = svg if svg else nombre
+        filas += f'''<div style="display:flex;align-items:center;gap:30px">
+<div style="width:160px;height:160px;flex:none;background:#fff;border-radius:50%;border:6px solid {cols[i]};display:grid;place-items:center;overflow:hidden;padding:{14 if svg and i == 2 else 0}px">{dentro}</div>
+<div><div style="font-weight:900;font-size:24px;color:{cols[i]};letter-spacing:2px;text-transform:uppercase">Paso {i + 1} · {et}</div><div class="bc" style="font-size:62px">{t}</div></div></div>'''
+        if i < 3:
+            filas += f'<div style="width:6px;height:40px;background:{C["linea"]};margin:2px 0 2px 77px;border-radius:4px"></div>'
+    return pagina(f'''{arco()}
+<div style="padding:56px 60px 0"><div class="logo">byignis</div>
+<h1 class="bc" style="font-size:92px;margin-top:14px">Cada juego<br><span class="morado">tiene un porqué</span></h1>
+<p style="font-size:32px;font-weight:700;color:{C['gris']};margin-top:12px">Así una actividad simple lleva a una habilidad real:</p>
+<div style="margin-top:26px">{filas}</div></div>
+<div class="cta">Actividades ordenadas de lo simple a lo difícil <b>Ver más →</b></div>''')
+
+@ad
+def a13_anatomia():
+    flechas = [('Fuerza de pinza', 70, 470, C['rosa']), ('Coordinación ojo-mano', 700, 450, C['azul']), ('Atención sostenida', 60, 880, C['verde']),
+               ('Control de la fuerza', 720, 870, C['naranja']), ('Paciencia y tolerancia', 380, 1060, C['morado'])]
+    et = ''.join(f'<div style="position:absolute;left:{x}px;top:{y}px;background:{c};color:#fff;border-radius:20px;padding:20px 26px;font-weight:900;font-size:31px;box-shadow:0 10px 24px rgba(31,36,51,.15)">✓ {t}</div>' for t, x, y, c in flechas)
+    return pagina(f'''{arco()}
+<div style="padding:56px 60px 0;text-align:center"><div class="logo">byignis</div>
+<h1 class="bc" style="font-size:102px;margin-top:14px">Parece un juego.<br><span class="morado">Es un ejercicio de terapia.</span></h1>
+<p style="font-size:32px;font-weight:700;color:{C['gris']};margin-top:14px">Actividad: Pesca de pompones</p></div>
+<div style="position:absolute;left:290px;top:520px;width:500px;height:500px;background:#fff;border-radius:50%;display:grid;place-items:center;box-shadow:0 20px 50px rgba(31,36,51,.12)">{ilus_pompones(400)}</div>
+{et}
+<div class="cta">Cada actividad explica qué trabaja <b>Ver más →</b></div>''')
+
+@ad
+def a14_vestirse():
+    logros = ['Quitarse y ponerse la camiseta', 'Abrochar botones', 'Ponerse el pantalón', 'Lavarse las manos', 'Comer con cuchara']
+    li = ''.join(f'<li style="display:flex;gap:14px;align-items:center;margin-bottom:16px"><span style="flex:none;width:40px;height:40px;border-radius:12px;background:{C["verde"]};color:#fff;display:grid;place-items:center;font-weight:900;font-size:26px">✓</span>{t}</li>' for t in logros)
+    return pagina(f'''{arco()}
+<div style="padding:56px 60px 0"><div class="logo">byignis</div>
+<h1 class="bc" style="font-size:96px;margin-top:14px">Que aprenda a hacerlo<br><span class="morado">solito, paso a paso</span></h1></div>
+<img src="{IMG}/p-auto-08.png" style="position:absolute;left:50px;top:400px;width:520px;background:#fff;transform:rotate(-4deg);box-shadow:0 18px 44px rgba(31,36,51,.22)">
+<img src="{IMG}/p-boton-12.png" style="position:absolute;left:330px;top:560px;width:520px;background:#fff;transform:rotate(3deg);box-shadow:0 18px 44px rgba(31,36,51,.22)">
+<div class="card" style="position:absolute;right:50px;top:420px;width:400px;padding:30px 28px"><div style="font-weight:900;font-size:24px;color:{C['verde']};letter-spacing:2px;margin-bottom:18px">RUTINAS CON PICTOGRAMAS</div>
+<ul style="list-style:none;font-size:28px;font-weight:800;line-height:1.2">{li}</ul></div>
+<div class="cta">Manual de Autonomía incluido de regalo <b>Ver más →</b></div>''')
+
+@ad
+def a15_historias():
+    sit = [('diente', 'El dentista'), ('escuela', 'El primer día de clases'), ('tijeras_pelo', 'El corte de pelo'), ('avion', 'Un viaje'), ('doctor', 'La visita al médico'), ('pastel', 'Un cumpleaños')]
+    g = ''.join(f'<div style="display:flex;align-items:center;gap:16px;background:#fff;border-radius:20px;padding:14px 18px"><div style="width:70px;height:70px;flex:none">{ic(k)}</div><div style="font-weight:800;font-size:27px;line-height:1.15">{t}</div></div>' for k, t in sit)
+    return pagina(f'''{arco()}
+<div style="padding:56px 60px 0"><div class="logo">byignis</div>
+<h1 class="bc" style="font-size:98px;margin-top:14px">Que sepa <span class="morado">qué esperar</span><br>antes de que pase</h1>
+<p style="font-size:32px;font-weight:700;color:{C['gris']};margin-top:14px">Cuentos ilustrados que le anticipan situaciones nuevas.</p></div>
+<img src="{IMG}/p-hist-06.png" style="position:absolute;left:60px;top:470px;width:470px;background:#fff;transform:rotate(-3deg);box-shadow:0 18px 44px rgba(31,36,51,.2)">
+<div style="position:absolute;right:60px;top:480px;width:450px;display:grid;gap:14px">{g}</div>
+<div class="cta">50 Historias sociales incluidas de regalo <b>Ver más →</b></div>''')
+
 if __name__ == '__main__':
     out = os.path.join(HERE, 'out'); os.makedirs(out, exist_ok=True)
     for fn in ADS:

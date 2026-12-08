@@ -93,3 +93,53 @@ Reglas de Meta para este nicho: no decir ni insinuar que el niño tiene una cond
 4. Antes de decidir, espera alrededor de 100 clics por anuncio.
 5. Lanza **08** solo como retargeting.
 6. Lanza **01**, **04** (con landing de lista) y **09** cuando tengas su landing.
+
+---
+
+# Anuncios 11 a 15 · lo que el niño aprende a hacer
+
+Enfoque: no se vende el PDF, se venden las habilidades que el niño practica.
+Regla de Meta: no prometer resultados garantizados ni plazos ("en 2 semanas escribirá").
+Usar "practica", "trabaja", "paso a paso".
+
+## 11 · Juegos hoy, habilidades para toda la vida
+- **Público:** frío, padres.
+- **Texto principal:** Agarrar bien el lápiz, usar tijeras, abotonarse, vestirse solo, comer solo… Son habilidades que se practican jugando. 300 actividades que trabajan la motricidad, la autonomía y la atención, explicadas paso a paso y ordenadas por edad.
+- **Título:** Lo que tu hijo practica jugando
+- **Botón:** Más información
+- **Destino:** landing del producto.
+
+## 12 · Cada juego tiene un porqué
+- **Público:** frío o tibio, padres y docentes.
+- **Texto principal:** Poner ganchos de ropa parece un simple juego, pero entrena la pinza de los dedos, y esa pinza es la que después sostiene el lápiz. Así están pensadas las 300 actividades: de lo simple a lo difícil, cada una con su objetivo.
+- **Título:** De un juego a una habilidad real
+- **Botón:** Más información
+- **Destino:** landing del producto.
+- **Nota:** "Mateo" es un nombre de ejemplo dibujado. Puedes cambiarlo en el generador.
+
+## 13 · Parece un juego. Es un ejercicio de terapia.
+- **Público:** frío, padres. También funciona con terapeutas.
+- **Texto principal:** Pasar pompones de un bowl a otro con una pinza de cocina trabaja la fuerza de pinza, la coordinación ojo-mano, la atención y el control de la fuerza. Cada actividad del libro te explica qué trabaja y cómo adaptarla.
+- **Título:** Cada actividad explica qué trabaja
+- **Botón:** Más información
+- **Destino:** landing del producto.
+
+## 14 · Que aprenda a hacerlo solito, paso a paso
+- **Público:** padres de niños pequeños, de 2 a 6 años.
+- **Texto principal:** Quitarse la camiseta, abrochar botones, ponerse el pantalón, lavarse las manos… El Manual de Autonomía (incluido de regalo) divide cada rutina en pasos con pictogramas, para que tu hijo la practique a su ritmo.
+- **Título:** Rutinas paso a paso con pictogramas
+- **Botón:** Más información
+- **Destino:** landing del producto.
+
+## 15 · Que sepa qué esperar antes de que pase
+- **Público:** padres y docentes.
+- **Texto principal:** El dentista, el primer día de clases, el corte de pelo, un viaje en avión… Las 50 Historias sociales (incluidas de regalo) son cuentos ilustrados que le cuentan a tu hijo qué va a pasar, para que llegue sabiendo qué esperar.
+- **Título:** Cuentos para anticipar situaciones nuevas
+- **Botón:** Más información
+- **Destino:** landing del producto.
+- **Ojo:** no escribir "para niños con TEA" en el texto del anuncio, porque Meta lo puede leer como una afirmación sobre la condición del niño. Ya está dentro del producto.
+
+## Cómo probarlos
+Prueba un concepto de "habilidad" (11, 12 o 13) contra el mejor concepto de la primera tanda
+(02, 03 o 10). Así sabrás si a tu público le vende más **la habilidad del niño**
+o **la comodidad del padre** (ahorro de tiempo, todo listo).
