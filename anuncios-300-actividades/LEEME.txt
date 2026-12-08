@@ -1,0 +1,12 @@
+ANUNCIOS · 300 Actividades de Terapia Ocupacional Infantil
+Todas las imágenes miden 1080x1350 (feed de Facebook e Instagram).
+Los textos de cada anuncio están en COPYS.md (busca por el número).
+
+1-padres-listos-para-publicar/  -> público frío: mamás y papás. Ya se pueden lanzar.
+2-terapeutas/                   -> segmentar a terapeutas ocupacionales. Link directo al checkout.
+3-docentes/                     -> segmentar a docentes de inicial y primaria.
+4-retargeting/                  -> solo para quienes visitaron la página y no compraron.
+5-esperan-su-landing/           -> NO lanzar todavía: el 01 necesita la página-artículo y el 09 el quiz.
+generador/                      -> código para regenerar o editar los anuncios.
+
+Primer test sugerido: 02, 03, 10, 11 y 13 con el mismo presupuesto, de 3 a 5 días.
