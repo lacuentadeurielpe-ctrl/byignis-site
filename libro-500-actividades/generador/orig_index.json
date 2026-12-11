@@ -1,0 +1,1838 @@
+{
+"acts": [
+{
+"n": 1,
+"area": "Integración sensorial",
+"t": "Rodar como tronco",
+"page": 8
+},
+{
+"n": 2,
+"area": "Integración sensorial",
+"t": "Sándwich de cojines",
+"page": 9
+},
+{
+"n": 3,
+"area": "Integración sensorial",
+"t": "Burrito en la manta",
+"page": 10
+},
+{
+"n": 4,
+"area": "Integración sensorial",
+"t": "Rebotes en la pelota grande",
+"page": 11
+},
+{
+"n": 5,
+"area": "Integración sensorial",
+"t": "Equilibrio sentado en la pelota",
+"page": 12
+},
+{
+"n": 6,
+"area": "Integración sensorial",
+"t": "Avión sobre la pelota",
+"page": 13
+},
+{
+"n": 7,
+"area": "Integración sensorial",
+"t": "Saltos en la colchoneta",
+"page": 14
+},
+{
+"n": 8,
+"area": "Integración sensorial",
+"t": "Saltos de canguro",
+"page": 15
+},
+{
+"n": 9,
+"area": "Integración sensorial",
+"t": "Aterrizaje en cojines",
+"page": 16
+},
+{
+"n": 10,
+"area": "Integración sensorial",
+"t": "Baile de las estatuas",
+"page": 17
+},
+{
+"n": 11,
+"area": "Integración sensorial",
+"t": "Música rápida, música lenta",
+"page": 18
+},
+{
+"n": 12,
+"area": "Integración sensorial",
+"t": "Columpio en el parque",
+"page": 19
+},
+{
+"n": 13,
+"area": "Integración sensorial",
+"t": "Tobogán con propósito",
+"page": 20
+},
+{
+"n": 14,
+"area": "Integración sensorial",
+"t": "Túnel de gateo",
+"page": 21
+},
+{
+"n": 15,
+"area": "Integración sensorial",
+"t": "Empujar la pared",
+"page": 22
+},
+{
+"n": 16,
+"area": "Integración sensorial",
+"t": "Tira y afloja",
+"page": 23
+},
+{
+"n": 17,
+"area": "Integración sensorial",
+"t": "Mudanza de libros",
+"page": 24
+},
+{
+"n": 18,
+"area": "Integración sensorial",
+"t": "Masaje de pizza",
+"page": 25
+},
+{
+"n": 19,
+"area": "Integración sensorial",
+"t": "Rodillo de pelota grande",
+"page": 26
+},
+{
+"n": 20,
+"area": "Integración sensorial",
+"t": "Saquito en el regazo",
+"page": 27
+},
+{
+"n": 21,
+"area": "Integración sensorial",
+"t": "Espagueti duro, espagueti blando",
+"page": 28
+},
+{
+"n": 22,
+"area": "Integración sensorial",
+"t": "Respiración de la flor y la vela",
+"page": 29
+},
+{
+"n": 23,
+"area": "Integración sensorial",
+"t": "Burbujas de calma",
+"page": 30
+},
+{
+"n": 24,
+"area": "Integración sensorial",
+"t": "Carrera de pompones soplando",
+"page": 31
+},
+{
+"n": 25,
+"area": "Integración sensorial",
+"t": "Batido con pajita",
+"page": 32
+},
+{
+"n": 26,
+"area": "Integración sensorial",
+"t": "Merienda crujiente y masticable",
+"page": 33
+},
+{
+"n": 27,
+"area": "Integración sensorial",
+"t": "Instrumentos de soplo",
+"page": 34
+},
+{
+"n": 28,
+"area": "Integración sensorial",
+"t": "Caja de la calma",
+"page": 35
+},
+{
+"n": 29,
+"area": "Integración sensorial",
+"t": "La cueva tranquila",
+"page": 36
+},
+{
+"n": 30,
+"area": "Integración sensorial",
+"t": "Botella de la calma",
+"page": 37
+},
+{
+"n": 31,
+"area": "Integración sensorial",
+"t": "Linterna en el techo",
+"page": 38
+},
+{
+"n": 32,
+"area": "Integración sensorial",
+"t": "Pañuelos que flotan",
+"page": 39
+},
+{
+"n": 33,
+"area": "Integración sensorial",
+"t": "Pelota colgante",
+"page": 40
+},
+{
+"n": 34,
+"area": "Integración sensorial",
+"t": "Detectives de sonidos",
+"page": 41
+},
+{
+"n": 35,
+"area": "Integración sensorial",
+"t": "El semáforo del cuerpo",
+"page": 42
+},
+{
+"n": 36,
+"area": "Integración sensorial",
+"t": "Postura del niño",
+"page": 43
+},
+{
+"n": 37,
+"area": "Integración sensorial",
+"t": "Despertar del cuerpo",
+"page": 44
+},
+{
+"n": 38,
+"area": "Integración sensorial",
+"t": "Montaña de cojines",
+"page": 45
+},
+{
+"n": 39,
+"area": "Integración sensorial",
+"t": "Exploración oral segura",
+"page": 46
+},
+{
+"n": 40,
+"area": "Integración sensorial",
+"t": "Masaje con pelota de texturas",
+"page": 47
+},
+{
+"n": 41,
+"area": "Integración sensorial",
+"t": "Caballito balancín",
+"page": 48
+},
+{
+"n": 42,
+"area": "Integración sensorial",
+"t": "Caminar sobre colchones blandos",
+"page": 49
+},
+{
+"n": 43,
+"area": "Integración sensorial",
+"t": "Saltar la serpiente",
+"page": 50
+},
+{
+"n": 44,
+"area": "Integración sensorial",
+"t": "Tortuga con caparazón",
+"page": 51
+},
+{
+"n": 45,
+"area": "Integración sensorial",
+"t": "Empujar la caja pesada",
+"page": 52
+},
+{
+"n": 46,
+"area": "Integración sensorial",
+"t": "Rayuela de cojines",
+"page": 53
+},
+{
+"n": 47,
+"area": "Integración sensorial",
+"t": "Escucha tu corazón",
+"page": 54
+},
+{
+"n": 48,
+"area": "Integración sensorial",
+"t": "Explorar el cuerpo quieto",
+"page": 55
+},
+{
+"n": 49,
+"area": "Integración sensorial",
+"t": "Cojín inestable para la tarea",
+"page": 56
+},
+{
+"n": 50,
+"area": "Integración sensorial",
+"t": "Caminata de elefante",
+"page": 57
+},
+{
+"n": 51,
+"area": "Procesamiento táctil",
+"t": "Bolsa misteriosa",
+"page": 59
+},
+{
+"n": 52,
+"area": "Procesamiento táctil",
+"t": "Tesoros en el arroz",
+"page": 60
+},
+{
+"n": 53,
+"area": "Procesamiento táctil",
+"t": "Espuma de afeitar en la mesa",
+"page": 61
+},
+{
+"n": 54,
+"area": "Procesamiento táctil",
+"t": "Masa casera de harina",
+"page": 62
+},
+{
+"n": 55,
+"area": "Procesamiento táctil",
+"t": "Masa mágica de maicena",
+"page": 63
+},
+{
+"n": 56,
+"area": "Procesamiento táctil",
+"t": "Camino sensorial descalzo",
+"page": 64
+},
+{
+"n": 57,
+"area": "Procesamiento táctil",
+"t": "Pintar con los pies",
+"page": 65
+},
+{
+"n": 58,
+"area": "Procesamiento táctil",
+"t": "Gelatina con tesoros",
+"page": 66
+},
+{
+"n": 59,
+"area": "Procesamiento táctil",
+"t": "Castillos de arena",
+"page": 67
+},
+{
+"n": 60,
+"area": "Procesamiento táctil",
+"t": "Agua tibia, agua fría",
+"page": 68
+},
+{
+"n": 61,
+"area": "Procesamiento táctil",
+"t": "Tablero de texturas",
+"page": 69
+},
+{
+"n": 62,
+"area": "Procesamiento táctil",
+"t": "Memoria de texturas",
+"page": 70
+},
+{
+"n": 63,
+"area": "Procesamiento táctil",
+"t": "Lavado de juguetes",
+"page": 71
+},
+{
+"n": 64,
+"area": "Procesamiento táctil",
+"t": "Pincel en el brazo",
+"page": 72
+},
+{
+"n": 65,
+"area": "Procesamiento táctil",
+"t": "Toalla de masaje",
+"page": 73
+},
+{
+"n": 66,
+"area": "Procesamiento táctil",
+"t": "Dibujos en la espalda",
+"page": 74
+},
+{
+"n": 67,
+"area": "Procesamiento táctil",
+"t": "¿Qué dedo toqué?",
+"page": 75
+},
+{
+"n": 68,
+"area": "Procesamiento táctil",
+"t": "Pasta cocida para explorar",
+"page": 76
+},
+{
+"n": 69,
+"area": "Procesamiento táctil",
+"t": "Collage de texturas",
+"page": 77
+},
+{
+"n": 70,
+"area": "Procesamiento táctil",
+"t": "Crema en manos y brazos",
+"page": 78
+},
+{
+"n": 71,
+"area": "Procesamiento táctil",
+"t": "Manos con espuma de jabón",
+"page": 79
+},
+{
+"n": 72,
+"area": "Procesamiento táctil",
+"t": "Modelar con arcilla",
+"page": 80
+},
+{
+"n": 73,
+"area": "Procesamiento táctil",
+"t": "Bandeja para los pies",
+"page": 81
+},
+{
+"n": 74,
+"area": "Procesamiento táctil",
+"t": "Bolsa sensorial sellada",
+"page": 82
+},
+{
+"n": 75,
+"area": "Procesamiento táctil",
+"t": "Pelotas de texturas",
+"page": 83
+},
+{
+"n": 76,
+"area": "Procesamiento táctil",
+"t": "Paseo de la naturaleza",
+"page": 84
+},
+{
+"n": 77,
+"area": "Procesamiento táctil",
+"t": "Estampar con esponjas",
+"page": 85
+},
+{
+"n": 78,
+"area": "Procesamiento táctil",
+"t": "Rescate de juguetes congelados",
+"page": 86
+},
+{
+"n": 79,
+"area": "Procesamiento táctil",
+"t": "Galletas con moldes",
+"page": 87
+},
+{
+"n": 80,
+"area": "Procesamiento táctil",
+"t": "¿Cuántos hay en mi mano?",
+"page": 88
+},
+{
+"n": 81,
+"area": "Procesamiento táctil",
+"t": "Formas a ciegas",
+"page": 89
+},
+{
+"n": 82,
+"area": "Procesamiento táctil",
+"t": "Despegar cinta adhesiva",
+"page": 90
+},
+{
+"n": 83,
+"area": "Procesamiento táctil",
+"t": "Desfile de disfraces",
+"page": 91
+},
+{
+"n": 84,
+"area": "Procesamiento táctil",
+"t": "Masaje de cabeza",
+"page": 92
+},
+{
+"n": 85,
+"area": "Procesamiento táctil",
+"t": "Paño tibio en la cara",
+"page": 93
+},
+{
+"n": 86,
+"area": "Propiocepción y equilibrio",
+"t": "Paseo del cangrejo",
+"page": 95
+},
+{
+"n": 87,
+"area": "Propiocepción y equilibrio",
+"t": "Caminar sobre la línea",
+"page": 96
+},
+{
+"n": 88,
+"area": "Propiocepción y equilibrio",
+"t": "Paseo del oso",
+"page": 97
+},
+{
+"n": 89,
+"area": "Propiocepción y equilibrio",
+"t": "Carretilla",
+"page": 98
+},
+{
+"n": 90,
+"area": "Propiocepción y equilibrio",
+"t": "Gateo con obstáculos",
+"page": 99
+},
+{
+"n": 91,
+"area": "Propiocepción y equilibrio",
+"t": "Tiempo boca abajo",
+"page": 100
+},
+{
+"n": 92,
+"area": "Propiocepción y equilibrio",
+"t": "Superman",
+"page": 101
+},
+{
+"n": 93,
+"area": "Propiocepción y equilibrio",
+"t": "Puente de manos",
+"page": 102
+},
+{
+"n": 94,
+"area": "Propiocepción y equilibrio",
+"t": "Postura del árbol",
+"page": 103
+},
+{
+"n": 95,
+"area": "Propiocepción y equilibrio",
+"t": "Flamenco con saquito",
+"page": 104
+},
+{
+"n": 96,
+"area": "Propiocepción y equilibrio",
+"t": "Caminar de puntillas",
+"page": 105
+},
+{
+"n": 97,
+"area": "Propiocepción y equilibrio",
+"t": "Caminar de talones",
+"page": 106
+},
+{
+"n": 98,
+"area": "Propiocepción y equilibrio",
+"t": "Viga baja",
+"page": 107
+},
+{
+"n": 99,
+"area": "Propiocepción y equilibrio",
+"t": "Saltos en un pie",
+"page": 108
+},
+{
+"n": 100,
+"area": "Propiocepción y equilibrio",
+"t": "Piedras del río",
+"page": 109
+},
+{
+"n": 101,
+"area": "Propiocepción y equilibrio",
+"t": "Lanzar la pelota pesada",
+"page": 110
+},
+{
+"n": 102,
+"area": "Propiocepción y equilibrio",
+"t": "Pelota grande entre los dos",
+"page": 111
+},
+{
+"n": 103,
+"area": "Propiocepción y equilibrio",
+"t": "Saltos de rana",
+"page": 112
+},
+{
+"n": 104,
+"area": "Propiocepción y equilibrio",
+"t": "Escaleras alternando pies",
+"page": 113
+},
+{
+"n": 105,
+"area": "Propiocepción y equilibrio",
+"t": "Equilibrio sobre el cojín",
+"page": 114
+},
+{
+"n": 106,
+"area": "Propiocepción y equilibrio",
+"t": "Llevar el vaso de agua",
+"page": 115
+},
+{
+"n": 107,
+"area": "Propiocepción y equilibrio",
+"t": "Huevo en la cuchara",
+"page": 116
+},
+{
+"n": 108,
+"area": "Propiocepción y equilibrio",
+"t": "Puente de cadera",
+"page": 117
+},
+{
+"n": 109,
+"area": "Propiocepción y equilibrio",
+"t": "Bicho bolita",
+"page": 118
+},
+{
+"n": 110,
+"area": "Propiocepción y equilibrio",
+"t": "Arrastre de foca",
+"page": 119
+},
+{
+"n": 111,
+"area": "Propiocepción y equilibrio",
+"t": "Empujar el carrito",
+"page": 120
+},
+{
+"n": 112,
+"area": "Propiocepción y equilibrio",
+"t": "Colgarse de la barra",
+"page": 121
+},
+{
+"n": 113,
+"area": "Propiocepción y equilibrio",
+"t": "Trepar la escalera",
+"page": 122
+},
+{
+"n": 114,
+"area": "Propiocepción y equilibrio",
+"t": "Patinaje en la alfombra",
+"page": 123
+},
+{
+"n": 115,
+"area": "Propiocepción y equilibrio",
+"t": "Equilibrio de rodillas",
+"page": 124
+},
+{
+"n": 116,
+"area": "Propiocepción y equilibrio",
+"t": "Libro en la cabeza",
+"page": 125
+},
+{
+"n": 117,
+"area": "Propiocepción y equilibrio",
+"t": "Saltar y aterrizar",
+"page": 126
+},
+{
+"n": 118,
+"area": "Propiocepción y equilibrio",
+"t": "Postura del avión",
+"page": 127
+},
+{
+"n": 119,
+"area": "Propiocepción y equilibrio",
+"t": "Sentadilla en la pared",
+"page": 128
+},
+{
+"n": 120,
+"area": "Propiocepción y equilibrio",
+"t": "Estatua con ojos cerrados",
+"page": 129
+},
+{
+"n": 121,
+"area": "Praxis y planificación motora",
+"t": "Circuito de cojines",
+"page": 131
+},
+{
+"n": 122,
+"area": "Praxis y planificación motora",
+"t": "Copia mi postura",
+"page": 132
+},
+{
+"n": 123,
+"area": "Praxis y planificación motora",
+"t": "El espejo",
+"page": 133
+},
+{
+"n": 124,
+"area": "Praxis y planificación motora",
+"t": "Simón dice",
+"page": 134
+},
+{
+"n": 125,
+"area": "Praxis y planificación motora",
+"t": "Dado de animales",
+"page": 135
+},
+{
+"n": 126,
+"area": "Praxis y planificación motora",
+"t": "Saltos en los aros",
+"page": 136
+},
+{
+"n": 127,
+"area": "Praxis y planificación motora",
+"t": "Construir según el modelo",
+"page": 137
+},
+{
+"n": 128,
+"area": "Praxis y planificación motora",
+"t": "Secuencias de palmadas",
+"page": 138
+},
+{
+"n": 129,
+"area": "Praxis y planificación motora",
+"t": "Saltar la cuerda",
+"page": 139
+},
+{
+"n": 130,
+"area": "Praxis y planificación motora",
+"t": "Tiro a la diana",
+"page": 140
+},
+{
+"n": 131,
+"area": "Praxis y planificación motora",
+"t": "Gol a la portería",
+"page": 141
+},
+{
+"n": 132,
+"area": "Praxis y planificación motora",
+"t": "Instrucciones de varios pasos",
+"page": 142
+},
+{
+"n": 133,
+"area": "Praxis y planificación motora",
+"t": "Telaraña de lana",
+"page": 143
+},
+{
+"n": 134,
+"area": "Praxis y planificación motora",
+"t": "El limbo",
+"page": 144
+},
+{
+"n": 135,
+"area": "Praxis y planificación motora",
+"t": "Saltos laterales sobre la línea",
+"page": 145
+},
+{
+"n": 136,
+"area": "Praxis y planificación motora",
+"t": "Rayuela",
+"page": 146
+},
+{
+"n": 137,
+"area": "Praxis y planificación motora",
+"t": "Rodar, levantarse y saltar",
+"page": 147
+},
+{
+"n": 138,
+"area": "Praxis y planificación motora",
+"t": "Coreografía sencilla",
+"page": 148
+},
+{
+"n": 139,
+"area": "Praxis y planificación motora",
+"t": "Pantomima de acciones",
+"page": 149
+},
+{
+"n": 140,
+"area": "Praxis y planificación motora",
+"t": "Torre de cajas grandes",
+"page": 150
+},
+{
+"n": 141,
+"area": "Praxis y planificación motora",
+"t": "Dibuja tu circuito",
+"page": 151
+},
+{
+"n": 142,
+"area": "Praxis y planificación motora",
+"t": "¿De cuántas formas puedo cruzar?",
+"page": 152
+},
+{
+"n": 143,
+"area": "Praxis y planificación motora",
+"t": "Tenis de globo",
+"page": 153
+},
+{
+"n": 144,
+"area": "Praxis y planificación motora",
+"t": "Esquiva la pelota",
+"page": 154
+},
+{
+"n": 145,
+"area": "Praxis y planificación motora",
+"t": "Atrapa la pelota que rebota",
+"page": 155
+},
+{
+"n": 146,
+"area": "Praxis y planificación motora",
+"t": "Batear con fideo de piscina",
+"page": 156
+},
+{
+"n": 147,
+"area": "Praxis y planificación motora",
+"t": "Carrera de sacos",
+"page": 157
+},
+{
+"n": 148,
+"area": "Praxis y planificación motora",
+"t": "Codo con rodilla contraria",
+"page": 158
+},
+{
+"n": 149,
+"area": "Praxis y planificación motora",
+"t": "Ochos con cinta",
+"page": 159
+},
+{
+"n": 150,
+"area": "Praxis y planificación motora",
+"t": "Saltos de tijera",
+"page": 160
+},
+{
+"n": 151,
+"area": "Praxis y planificación motora",
+"t": "Mapa del tesoro",
+"page": 161
+},
+{
+"n": 152,
+"area": "Praxis y planificación motora",
+"t": "Lanzar a los aros de colores",
+"page": 162
+},
+{
+"n": 153,
+"area": "Praxis y planificación motora",
+"t": "Pase de pelota sentados",
+"page": 163
+},
+{
+"n": 154,
+"area": "Praxis y planificación motora",
+"t": "Letras con el cuerpo",
+"page": 164
+},
+{
+"n": 155,
+"area": "Praxis y planificación motora",
+"t": "Pisar las huellas",
+"page": 165
+},
+{
+"n": 156,
+"area": "Coordinación motora fina",
+"t": "Pinzas y pompones",
+"page": 167
+},
+{
+"n": 157,
+"area": "Coordinación motora fina",
+"t": "Ensartar cuentas grandes",
+"page": 168
+},
+{
+"n": 158,
+"area": "Coordinación motora fina",
+"t": "Collar de cereales",
+"page": 169
+},
+{
+"n": 159,
+"area": "Coordinación motora fina",
+"t": "Pinzas en el plato",
+"page": 170
+},
+{
+"n": 160,
+"area": "Coordinación motora fina",
+"t": "Bolitas y churros de plastilina",
+"page": 171
+},
+{
+"n": 161,
+"area": "Coordinación motora fina",
+"t": "Tesoros en la plastilina",
+"page": 172
+},
+{
+"n": 162,
+"area": "Coordinación motora fina",
+"t": "Gotero de colores",
+"page": 173
+},
+{
+"n": 163,
+"area": "Coordinación motora fina",
+"t": "Alcancía de monedas",
+"page": 174
+},
+{
+"n": 164,
+"area": "Coordinación motora fina",
+"t": "Pegatinas en el camino",
+"page": 175
+},
+{
+"n": 165,
+"area": "Coordinación motora fina",
+"t": "Rasgar papel",
+"page": 176
+},
+{
+"n": 166,
+"area": "Coordinación motora fina",
+"t": "Bolitas de papel de seda",
+"page": 177
+},
+{
+"n": 167,
+"area": "Coordinación motora fina",
+"t": "Recortar líneas rectas",
+"page": 178
+},
+{
+"n": 168,
+"area": "Coordinación motora fina",
+"t": "Recortar curvas",
+"page": 179
+},
+{
+"n": 169,
+"area": "Coordinación motora fina",
+"t": "Abrir y cerrar frascos",
+"page": 180
+},
+{
+"n": 170,
+"area": "Coordinación motora fina",
+"t": "Tarjetas de costura",
+"page": 181
+},
+{
+"n": 171,
+"area": "Coordinación motora fina",
+"t": "Geoplano con gomas",
+"page": 182
+},
+{
+"n": 172,
+"area": "Coordinación motora fina",
+"t": "Torre de bloques",
+"page": 183
+},
+{
+"n": 173,
+"area": "Coordinación motora fina",
+"t": "Bloques encajables",
+"page": 184
+},
+{
+"n": 174,
+"area": "Coordinación motora fina",
+"t": "Rompecabezas de perilla",
+"page": 185
+},
+{
+"n": 175,
+"area": "Coordinación motora fina",
+"t": "Trasvasar con cuchara",
+"page": 186
+},
+{
+"n": 176,
+"area": "Coordinación motora fina",
+"t": "Exprimir la esponja",
+"page": 187
+},
+{
+"n": 177,
+"area": "Coordinación motora fina",
+"t": "Tuercas y tornillos",
+"page": 188
+},
+{
+"n": 178,
+"area": "Coordinación motora fina",
+"t": "Limpiapipas en el colador",
+"page": 189
+},
+{
+"n": 179,
+"area": "Coordinación motora fina",
+"t": "Pajitas en la botella",
+"page": 190
+},
+{
+"n": 180,
+"area": "Coordinación motora fina",
+"t": "Monedas de la palma a los dedos",
+"page": 191
+},
+{
+"n": 181,
+"area": "Coordinación motora fina",
+"t": "Girar el lápiz",
+"page": 192
+},
+{
+"n": 182,
+"area": "Coordinación motora fina",
+"t": "Dedos que saludan",
+"page": 193
+},
+{
+"n": 183,
+"area": "Coordinación motora fina",
+"t": "Marionetas de dedo",
+"page": 194
+},
+{
+"n": 184,
+"area": "Coordinación motora fina",
+"t": "Pintar con pinza y pompón",
+"page": 195
+},
+{
+"n": 185,
+"area": "Coordinación motora fina",
+"t": "Cortar plastilina",
+"page": 196
+},
+{
+"n": 186,
+"area": "Coordinación motora fina",
+"t": "Amasar pan",
+"page": 197
+},
+{
+"n": 187,
+"area": "Coordinación motora fina",
+"t": "Pelota antiestrés",
+"page": 198
+},
+{
+"n": 188,
+"area": "Coordinación motora fina",
+"t": "Abanico de papel",
+"page": 199
+},
+{
+"n": 189,
+"area": "Coordinación motora fina",
+"t": "Encajar figuras",
+"page": 200
+},
+{
+"n": 190,
+"area": "Coordinación motora fina",
+"t": "Apilar vasos",
+"page": 201
+},
+{
+"n": 191,
+"area": "Coordinación motora fina",
+"t": "Pasar páginas",
+"page": 202
+},
+{
+"n": 192,
+"area": "Coordinación motora fina",
+"t": "Meter y sacar",
+"page": 203
+},
+{
+"n": 193,
+"area": "Coordinación motora fina",
+"t": "Cereales con pinza",
+"page": 204
+},
+{
+"n": 194,
+"area": "Coordinación motora fina",
+"t": "Pesca con pinzas",
+"page": 205
+},
+{
+"n": 195,
+"area": "Coordinación motora fina",
+"t": "Erizo de plastilina",
+"page": 206
+},
+{
+"n": 196,
+"area": "Coordinación motora fina",
+"t": "Pulverizador de agua",
+"page": 207
+},
+{
+"n": 197,
+"area": "Coordinación motora fina",
+"t": "Tapar y destapar rotuladores",
+"page": 208
+},
+{
+"n": 198,
+"area": "Coordinación motora fina",
+"t": "Lucha de pulgares",
+"page": 209
+},
+{
+"n": 199,
+"area": "Coordinación motora fina",
+"t": "Piano de dedos",
+"page": 210
+},
+{
+"n": 200,
+"area": "Coordinación motora fina",
+"t": "Figuras con limpiapipas",
+"page": 211
+},
+{
+"n": 201,
+"area": "Grafomotricidad",
+"t": "Trazos en bandeja de sal",
+"page": 213
+},
+{
+"n": 202,
+"area": "Grafomotricidad",
+"t": "Pintar en vertical",
+"page": 214
+},
+{
+"n": 203,
+"area": "Grafomotricidad",
+"t": "Garabateo libre",
+"page": 215
+},
+{
+"n": 204,
+"area": "Grafomotricidad",
+"t": "La lluvia: líneas verticales",
+"page": 216
+},
+{
+"n": 205,
+"area": "Grafomotricidad",
+"t": "Caminos: líneas horizontales",
+"page": 217
+},
+{
+"n": 206,
+"area": "Grafomotricidad",
+"t": "Burbujas: círculos",
+"page": 218
+},
+{
+"n": 207,
+"area": "Grafomotricidad",
+"t": "Cruz y aspa",
+"page": 219
+},
+{
+"n": 208,
+"area": "Grafomotricidad",
+"t": "Montañas: zigzag",
+"page": 220
+},
+{
+"n": 209,
+"area": "Grafomotricidad",
+"t": "Olas del mar: ondas",
+"page": 221
+},
+{
+"n": 210,
+"area": "Grafomotricidad",
+"t": "Caracoles: espirales",
+"page": 222
+},
+{
+"n": 211,
+"area": "Grafomotricidad",
+"t": "Laberintos simples",
+"page": 223
+},
+{
+"n": 212,
+"area": "Grafomotricidad",
+"t": "Unir los puntos",
+"page": 224
+},
+{
+"n": 213,
+"area": "Grafomotricidad",
+"t": "Carretera para el auto",
+"page": 225
+},
+{
+"n": 214,
+"area": "Grafomotricidad",
+"t": "Pintura de dedos",
+"page": 226
+},
+{
+"n": 215,
+"area": "Grafomotricidad",
+"t": "Crayones pequeños",
+"page": 227
+},
+{
+"n": 216,
+"area": "Grafomotricidad",
+"t": "El cocodrilo agarra el lápiz",
+"page": 228
+},
+{
+"n": 217,
+"area": "Grafomotricidad",
+"t": "Postura para escribir",
+"page": 229
+},
+{
+"n": 218,
+"area": "Grafomotricidad",
+"t": "Dibujar en la ventana",
+"page": 230
+},
+{
+"n": 219,
+"area": "Grafomotricidad",
+"t": "Pizarra y tiza",
+"page": 231
+},
+{
+"n": 220,
+"area": "Grafomotricidad",
+"t": "Copiar el cuadrado",
+"page": 232
+},
+{
+"n": 221,
+"area": "Grafomotricidad",
+"t": "Copiar el triángulo",
+"page": 233
+},
+{
+"n": 222,
+"area": "Grafomotricidad",
+"t": "Letras de plastilina",
+"page": 234
+},
+{
+"n": 223,
+"area": "Grafomotricidad",
+"t": "Letras en el aire y en la espalda",
+"page": 235
+},
+{
+"n": 224,
+"area": "Grafomotricidad",
+"t": "Calcar dibujos",
+"page": 236
+},
+{
+"n": 225,
+"area": "Grafomotricidad",
+"t": "Colorear dentro de los límites",
+"page": 237
+},
+{
+"n": 226,
+"area": "Grafomotricidad",
+"t": "Repasar letras punteadas",
+"page": 238
+},
+{
+"n": 227,
+"area": "Grafomotricidad",
+"t": "Escribir mi nombre",
+"page": 239
+},
+{
+"n": 228,
+"area": "Grafomotricidad",
+"t": "El palito espaciador",
+"page": 240
+},
+{
+"n": 229,
+"area": "Grafomotricidad",
+"t": "Cielo, pasto y tierra",
+"page": 241
+},
+{
+"n": 230,
+"area": "Grafomotricidad",
+"t": "Dibujar una persona paso a paso",
+"page": 242
+},
+{
+"n": 231,
+"area": "Grafomotricidad",
+"t": "Pintar con agua",
+"page": 243
+},
+{
+"n": 232,
+"area": "Grafomotricidad",
+"t": "Olas con bucles",
+"page": 244
+},
+{
+"n": 233,
+"area": "Grafomotricidad",
+"t": "Números con trazos",
+"page": 245
+},
+{
+"n": 234,
+"area": "Grafomotricidad",
+"t": "Estrellas y diagonales",
+"page": 246
+},
+{
+"n": 235,
+"area": "Grafomotricidad",
+"t": "Copiar de la pizarra",
+"page": 247
+},
+{
+"n": 236,
+"area": "Actividades de la vida diaria",
+"t": "Abrochar botones grandes",
+"page": 249
+},
+{
+"n": 237,
+"area": "Actividades de la vida diaria",
+"t": "Ponerse los calcetines",
+"page": 250
+},
+{
+"n": 238,
+"area": "Actividades de la vida diaria",
+"t": "Ponerse la camiseta",
+"page": 251
+},
+{
+"n": 239,
+"area": "Actividades de la vida diaria",
+"t": "Zapatos de velcro",
+"page": 252
+},
+{
+"n": 240,
+"area": "Actividades de la vida diaria",
+"t": "Atar los cordones",
+"page": 253
+},
+{
+"n": 241,
+"area": "Actividades de la vida diaria",
+"t": "Subir la cremallera",
+"page": 254
+},
+{
+"n": 242,
+"area": "Actividades de la vida diaria",
+"t": "El truco de la chaqueta",
+"page": 255
+},
+{
+"n": 243,
+"area": "Actividades de la vida diaria",
+"t": "Lavado de manos",
+"page": 256
+},
+{
+"n": 244,
+"area": "Actividades de la vida diaria",
+"t": "Cepillado de dientes",
+"page": 257
+},
+{
+"n": 245,
+"area": "Actividades de la vida diaria",
+"t": "Peinarse frente al espejo",
+"page": 258
+},
+{
+"n": 246,
+"area": "Actividades de la vida diaria",
+"t": "Ropa sucia al canasto",
+"page": 259
+},
+{
+"n": 247,
+"area": "Actividades de la vida diaria",
+"t": "Comer con cuchara",
+"page": 260
+},
+{
+"n": 248,
+"area": "Actividades de la vida diaria",
+"t": "Usar el tenedor",
+"page": 261
+},
+{
+"n": 249,
+"area": "Actividades de la vida diaria",
+"t": "Cortar la banana",
+"page": 262
+},
+{
+"n": 250,
+"area": "Actividades de la vida diaria",
+"t": "Untar el pan",
+"page": 263
+},
+{
+"n": 251,
+"area": "Actividades de la vida diaria",
+"t": "Servir agua de la jarra",
+"page": 264
+},
+{
+"n": 252,
+"area": "Actividades de la vida diaria",
+"t": "Beber de vaso abierto",
+"page": 265
+},
+{
+"n": 253,
+"area": "Actividades de la vida diaria",
+"t": "Abrir la lonchera",
+"page": 266
+},
+{
+"n": 254,
+"area": "Actividades de la vida diaria",
+"t": "Poner la mesa",
+"page": 267
+},
+{
+"n": 255,
+"area": "Actividades de la vida diaria",
+"t": "Recoger por categorías",
+"page": 268
+},
+{
+"n": 256,
+"area": "Actividades de la vida diaria",
+"t": "Preparar la mochila",
+"page": 269
+},
+{
+"n": 257,
+"area": "Actividades de la vida diaria",
+"t": "Rutina visual de la mañana",
+"page": 270
+},
+{
+"n": 258,
+"area": "Actividades de la vida diaria",
+"t": "Sonarse la nariz",
+"page": 271
+},
+{
+"n": 259,
+"area": "Actividades de la vida diaria",
+"t": "Doblar la ropa",
+"page": 272
+},
+{
+"n": 260,
+"area": "Actividades de la vida diaria",
+"t": "Estirar la cama",
+"page": 273
+},
+{
+"n": 261,
+"area": "Actividades de la vida diaria",
+"t": "Preparar un sándwich",
+"page": 274
+},
+{
+"n": 262,
+"area": "Actividades de la vida diaria",
+"t": "Pelar una mandarina",
+"page": 275
+},
+{
+"n": 263,
+"area": "Actividades de la vida diaria",
+"t": "Regar las plantas",
+"page": 276
+},
+{
+"n": 264,
+"area": "Actividades de la vida diaria",
+"t": "Lavar los platos de plástico",
+"page": 277
+},
+{
+"n": 265,
+"area": "Actividades de la vida diaria",
+"t": "Gorro y guantes",
+"page": 278
+},
+{
+"n": 266,
+"area": "Actividades de la vida diaria",
+"t": "Llaves y candados",
+"page": 279
+},
+{
+"n": 267,
+"area": "Actividades de la vida diaria",
+"t": "Elegir la ropa según el clima",
+"page": 280
+},
+{
+"n": 268,
+"area": "Actividades de la vida diaria",
+"t": "Tender la ropa",
+"page": 281
+},
+{
+"n": 269,
+"area": "Actividades de la vida diaria",
+"t": "Limpiar la mesa",
+"page": 282
+},
+{
+"n": 270,
+"area": "Actividades de la vida diaria",
+"t": "Emparejar calcetines",
+"page": 283
+},
+{
+"n": 271,
+"area": "Juego terapéutico",
+"t": "Bolos con botellas",
+"page": 285
+},
+{
+"n": 272,
+"area": "Juego terapéutico",
+"t": "Memoria de pares",
+"page": 286
+},
+{
+"n": 273,
+"area": "Juego terapéutico",
+"t": "Dominó de colores",
+"page": 287
+},
+{
+"n": 274,
+"area": "Juego terapéutico",
+"t": "La oca de movimientos",
+"page": 288
+},
+{
+"n": 275,
+"area": "Juego terapéutico",
+"t": "Frío o caliente",
+"page": 289
+},
+{
+"n": 276,
+"area": "Juego terapéutico",
+"t": "La tiendita",
+"page": 290
+},
+{
+"n": 277,
+"area": "Juego terapéutico",
+"t": "La cocinita",
+"page": 291
+},
+{
+"n": 278,
+"area": "Juego terapéutico",
+"t": "Teatro de títeres",
+"page": 292
+},
+{
+"n": 279,
+"area": "Juego terapéutico",
+"t": "Carrera de relevos",
+"page": 293
+},
+{
+"n": 280,
+"area": "Juego terapéutico",
+"t": "Globo que no cae",
+"page": 294
+},
+{
+"n": 281,
+"area": "Juego terapéutico",
+"t": "Torre que se cae",
+"page": 295
+},
+{
+"n": 282,
+"area": "Juego terapéutico",
+"t": "Encestar en la caja",
+"page": 296
+},
+{
+"n": 283,
+"area": "Juego terapéutico",
+"t": "Búsqueda del tesoro con pistas",
+"page": 297
+},
+{
+"n": 284,
+"area": "Juego terapéutico",
+"t": "Twister casero",
+"page": 298
+},
+{
+"n": 285,
+"area": "Juego terapéutico",
+"t": "Dado de emociones",
+"page": 299
+},
+{
+"n": 286,
+"area": "Juego terapéutico",
+"t": "Lotería de imágenes",
+"page": 300
+},
+{
+"n": 287,
+"area": "Juego terapéutico",
+"t": "Fuerte de mantas",
+"page": 301
+},
+{
+"n": 288,
+"area": "Juego terapéutico",
+"t": "Tiro al blanco con calcetines",
+"page": 302
+},
+{
+"n": 289,
+"area": "Juego terapéutico",
+"t": "Sillas musicales cooperativas",
+"page": 303
+},
+{
+"n": 290,
+"area": "Juego terapéutico",
+"t": "Atrapa las burbujas",
+"page": 304
+},
+{
+"n": 291,
+"area": "Juego terapéutico",
+"t": "Carrera de autos en la rampa",
+"page": 305
+},
+{
+"n": 292,
+"area": "Juego terapéutico",
+"t": "Paracaídas con sábana",
+"page": 306
+},
+{
+"n": 293,
+"area": "Juego terapéutico",
+"t": "Rompecabezas de piso",
+"page": 307
+},
+{
+"n": 294,
+"area": "Juego terapéutico",
+"t": "Pasa la pelota y di un nombre",
+"page": 308
+},
+{
+"n": 295,
+"area": "Juego terapéutico",
+"t": "Laberinto en una caja",
+"page": 309
+},
+{
+"n": 296,
+"area": "Juego terapéutico",
+"t": "Hockey con escoba",
+"page": 310
+},
+{
+"n": 297,
+"area": "Juego terapéutico",
+"t": "Veterinario de peluches",
+"page": 311
+},
+{
+"n": 298,
+"area": "Juego terapéutico",
+"t": "Secuencia de colores",
+"page": 312
+},
+{
+"n": 299,
+"area": "Juego terapéutico",
+"t": "A esconderse",
+"page": 313
+},
+{
+"n": 300,
+"area": "Juego terapéutico",
+"t": "Ciudad de bloques",
+"page": 314
+}
+],
+"divs": [
+{
+"page": 7,
+"txt": "ÁREA 1 DE 8 Integración sensorial Actividades para organizar el cuerpo a través "
+},
+{
+"page": 58,
+"txt": "ÁREA 2 DE 8 Procesamiento táctil Experiencias con texturas, temperaturas y mater"
+},
+{
+"page": 94,
+"txt": "ÁREA 3 DE 8 Propiocepción y equilibrio Ejercicios de fuerza, trabajo pesado y eq"
+},
+{
+"page": 130,
+"txt": "ÁREA 4 DE 8 Praxis y planificación motora Juegos para idear, planificar y ejecut"
+},
+{
+"page": 166,
+"txt": "ÁREA 5 DE 8 Coordinación motora fina Actividades para fortalecer la mano, desarr"
+},
+{
+"page": 212,
+"txt": "ÁREA 6 DE 8 Grafomotricidad Trazos, agarre del lápiz, postura y primeras letras,"
+},
+{
+"page": 248,
+"txt": "ÁREA 7 DE 8 Actividades de la vida diaria Vestido, alimentación, higiene y tarea"
+},
+{
+"page": 284,
+"txt": "ÁREA 8 DE 8 Juego terapéutico Juegos para trabajar turnos, reglas, emociones, co"
+}
+]
+}
